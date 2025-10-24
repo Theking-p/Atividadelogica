@@ -1,0 +1,36 @@
+
+# Criação da matriz 3x3
+matriz = []
+
+# Leitura dos valores
+for i in range(3):
+    linha = []
+    for j in range(3):
+        valor = int(input(f"Digite o valor para posição [{i}][{j}]: "))
+        linha.append(valor)
+    matriz.append(linha)
+
+# Exibição da matriz
+print("\nMatriz 3x3:")
+for linha in matriz:
+    for valor in linha:
+        print(f"{valor:^5}", end=" ")
+    print()
+
+# A) Soma dos valores pares
+soma_pares = sum(valor for linha in matriz for valor in linha if valor % 2 == 0)
+
+# B) Soma dos valores da terceira coluna
+soma_terceira_coluna = sum(matriz[i][2] for i in range(3))
+
+# C) Maior valor da segunda linha
+maior_segunda_linha = max(matriz[1])
+
+# Resultados
+print(f"\nA) Soma dos valores pares: {soma_pares}")
+print(f"B) Soma dos valores da terceira coluna: {soma_terceira_coluna}")
+print(f"C) Maior valor da segunda linha: {maior_segunda_linha}")
+
+# No input poderia deixar mais explicativo por exemplo: (input("digite um numero inteiro") Pode adicionar comentários curtos, O código não trata erros caso o usuário digite algo que não seja número.
+
+                                                         #NOME DA DUPLA PYETRO E KEVIN
